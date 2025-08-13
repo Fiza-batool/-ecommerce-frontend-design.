@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>eCommerce Frontend</title>
+    <link rel="stylesheet" href="productlist.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ========== HEADER ========== -->
+    <header>
+      <!-- Top Header -->
+      <div class="top-header">
+        <!-- Logo -->
+        <div class="logo">
+          <img src="images/logo.png" alt="Brand Logo" />
+          <span>Brand</span>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-bar">
+          <input type="text" placeholder="Search" />
+          <select>
+            <option>All category</option>
+          </select>
+          <button>Search</button>
+        </div>
+
+        <!-- Icons -->
+        <div class="header-icons">
+          <div class="icon-item">
+            <img src="images/m.png" alt="Profile Icon" />
+            <span>Profile</span>
+          </div>
+          <div class="icon-item">
+            <img src="images/n.png" alt="Message Icon" />
+            <span>Message</span>
+          </div>
+          <div class="icon-item">
+            <img src="images/o.png" alt="Orders Icon" />
+            <span>Orders</span>
+          </div>
+          <div class="icon-item">
+            <img src="images/p.png" alt="Cart Icon" />
+            <span>My cart</span>
+          </div>
+        </div>
+      </div>
+      <!-- Navigation Bar -->
+      <nav class="main-nav">
+        <ul class="nav-left">
+          <li><img src="images/menu.png" alt="Menu Icon" /> All category</li>
+          <li>Hot offers</li>
+          <li>Gift boxes</li>
+          <li>Projects</li>
+          <li>Menu item</li>
+          <li>Help ▾</li>
+        </ul>
+
+        <div class="nav-right">
+          <select>
+            <option>English, USD</option>
+          </select>
+          <div class="ship-to">
+            <img src="images/ship.png" alt="Germany Flag" />
+            <span>Ship to</span>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Breadcrumb with Price -->
+    <nav class="breadcrumb">
+      <a href="#">Home</a>
+      <span>›</span>
+      <a href="#">Clothings</a>
+      <span>›</span>
+      <a href="#">Men's wear</a>
+      <span>›</span>
+      <a href="#">Summer clothing</a>
+    </nav>
+    <!-- main section -->
+    <main class="container">
+      <aside class="sidebar">
+        <!-- Category -->
+        <div class="filter-group">
+          <h4>Category</h4>
+          <label><input type="checkbox" /> Mobile accessory</label>
+          <label><input type="checkbox" /> Electronics</label>
+          <label><input type="checkbox" /> Smartphones</label>
+          <label><input type="checkbox" /> Modern tech</label>
+          <a href="#">See all</a>
+        </div>
+
+        <!-- Brands -->
+        <div class="filter-group">
+          <h4>Brands</h4>
+          <label><input type="checkbox" /> Samsung</label>
+          <label><input type="checkbox" /> Apple</label>
+          <label><input type="checkbox" /> Huawei</label>
+          <label><input type="checkbox" /> Poco</label>
+          <label><input type="checkbox" /> Lenovo</label>
+          <a href="#">See all</a>
+        </div>
+
+        <!-- Features -->
+        <div class="filter-group">
+          <h4>Features</h4>
+          <label><input type="checkbox" /> Metallic</label>
+          <label><input type="checkbox" /> Plastic cover</label>
+          <label><input type="checkbox" /> 8GB Ram</label>
+          <label><input type="checkbox" /> Large Memory</label>
+          <a href="#">See all</a>
+        </div>
+
+        <!-- Price Range -->
+        <div class="filter-group">
+          <h4>Price range</h4>
+          <div class="price-input">
+            <input type="number" placeholder="Min" />
+            <input type="number" placeholder="Max" />
+          </div>
+          <div class="slider-container">
+            <input
+              type="range"
+              min="0"
+              max="9999"
+              value="1000"
+              class="range-slider"
+            />
+            <input
+              type="range"
+              min="0"
+              max="9999"
+              value="7000"
+              class="range-slider"
+            />
+          </div>
+          <button class="apply-btn">Apply</button>
+        </div>
+
+        <!-- Condition -->
+        <div class="filter-group">
+          <h4>Condition</h4>
+          <label><input type="radio" name="condition" /> Any</label>
+          <label><input type="radio" name="condition" /> Refurbished</label>
+          <label><input type="radio" name="condition" /> Brand new</label>
+          <label><input type="radio" name="condition" /> Old items</label>
+        </div>
+
+        <!-- Ratings -->
+        <!-- Ratings -->
+        <div class="filter-group">
+          <h4>Ratings</h4>
+
+          <label class="rating-label">
+            <input type="checkbox" name="rating" value="4stars" />
+            <span class="stars">
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star">★</span>
+            </span>
+          </label>
+
+          <label class="rating-label">
+            <input type="checkbox" name="rating" value="3stars" />
+            <span class="stars">
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star">★</span>
+              <span class="star">★</span>
+            </span>
+          </label>
+
+          <label class="rating-label">
+            <input type="checkbox" name="rating" value="2stars" />
+            <span class="stars">
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star">★</span>
+              <span class="star">★</span>
+              <span class="star">★</span>
+            </span>
+          </label>
+
+          <label class="rating-label">
+            <input type="checkbox" name="rating" value="4stars" />
+            <span class="stars">
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star">★</span>
+            </span>
+          </label>
+        </div>
+      </aside>
+      <div class="product-list-container">
+        <!-- Filter Header -->
+        <div class="filter-header">
+          <span>12,911 items in <strong>Mobile accessory</strong></span>
+          <div class="filter-actions">
+            <label><input type="checkbox" /> Verified only</label>
+            <select>
+              <option>Featured</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+            </select>
+            <div class="view-icons">
+              <button class="grid-view active">🔳</button>
+              <button class="list-view">📋</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Item -->
+        <div class="product-item">
+          <img src="images/1.jpg" alt="Canon Camera" />
+          <div class="product-details">
+            <h3>Canon Camera EOS 2000, Black 10x zoom</h3>
+            <div class="price">
+              <span class="new-price">$998.00</span>
+              <span class="old-price">$1100.00</span>
+            </div>
+            <div class="product-meta">
+              ⭐ 7.5 | 154 orders |
+              <span class="free-shipping">Free Shipping</span>
+            </div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+            <a href="#" class="view-details">View details</a>
+          </div>
+          <div class="wishlist">❤️</div>
+        </div>
+        <div class="product-item">
+          <img src="images/camera.png" alt="Canon Camera" />
+          <div class="product-details">
+            <h3>Canon Camera EOS 2000, Black 10x zoom</h3>
+            <div class="price">
+              <span class="new-price">$998.00</span>
+              <span class="old-price">$1100.00</span>
+            </div>
+            <div class="product-meta">
+              ⭐ 7.5 | 154 orders |
+              <span class="free-shipping">Free Shipping</span>
+            </div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+            <a href="#" class="view-details">View details</a>
+          </div>
+          <div class="wishlist">❤️</div>
+        </div>
+        <div class="product-item">
+          <img src="images/laptp.png" alt="Canon Camera" />
+          <div class="product-details">
+            <h3>Canon Camera EOS 2000, Black 10x zoom</h3>
+            <div class="price">
+              <span class="new-price">$998.00</span>
+              <span class="old-price">$1100.00</span>
+            </div>
+            <div class="product-meta">
+              ⭐ 7.5 | 154 orders |
+              <span class="free-shipping">Free Shipping</span>
+            </div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+            <a href="#" class="view-details">View details</a>
+          </div>
+          <div class="wishlist">❤️</div>
+        </div>
+        <div class="product-item">
+          <img src="images/8.png" alt="Canon Camera" />
+          <div class="product-details">
+            <h3>Canon Camera EOS 2000, Black 10x zoom</h3>
+            <div class="price">
+              <span class="new-price">$998.00</span>
+              <span class="old-price">$1100.00</span>
+            </div>
+            <div class="product-meta">
+              ⭐ 7.5 | 154 orders |
+              <span class="free-shipping">Free Shipping</span>
+            </div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+            <a href="#" class="view-details">View details</a>
+          </div>
+          <div class="wishlist">❤️</div>
+        </div>
+        <div class="product-item">
+          <img src="images/head2.png" alt="Canon Camera" />
+          <div class="product-details">
+            <h3>Canon Camera EOS 2000, Black 10x zoom</h3>
+            <div class="price">
+              <span class="new-price">$998.00</span>
+              <span class="old-price">$1100.00</span>
+            </div>
+            <div class="product-meta">
+              ⭐ 7.5 | 154 orders |
+              <span class="free-shipping">Free Shipping</span>
+            </div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+            <a href="#" class="view-details">View details</a>
+          </div>
+          <div class="wishlist">❤️</div>
+        </div>
+        <div class="product-item">
+          <img src="images/phone.jpg" alt="Canon Camera" />
+          <div class="product-details">
+            <h3>Canon Camera EOS 2000, Black 10x zoom</h3>
+            <div class="price">
+              <span class="new-price">$998.00</span>
+              <span class="old-price">$1100.00</span>
+            </div>
+            <div class="product-meta">
+              ⭐ 7.5 | 154 orders |
+              <span class="free-shipping">Free Shipping</span>
+            </div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+            <a href="#" class="view-details">View details</a>
+          </div>
+          <div class="wishlist">❤️</div>
+        </div>
+
+        <!-- Repeat product-item for other products... -->
+
+        <!-- Pagination -->
+        <div class="pagination">
+          <select>
+            <option>Show 10</option>
+            <option>Show 20</option>
+          </select>
+          <div class="page-numbers">
+            <button class="active">1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>›</button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="main.js"></script>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="main-footer">
+      <!-- Newsletter -->
+      <div class="newsletter">
+        <h4>Subscribe to our newsletter</h4>
+        <p>Get the latest updates and offers.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Enter your email" />
+          <button>Subscribe</button>
+        </div>
+      </div>
+
+      <!-- Footer Columns -->
+      <div class="footer-columns">
+        <!-- Brand -->
+        <div class="footer-col brand-col">
+          <h4>Brand</h4>
+          <p>Best products at best prices, delivered to your doorstep.</p>
+          <div class="social-icons">
+            <a href="#"><img src="images/facebook3.png" alt="Facebook" /></a>
+            <a href="#"><img src="images/instagram3.png" alt="Instagram" /></a>
+            <a href="#"><img src="images/linkedin3.png" alt="LinkedIn" /></a>
+            <a href="#"><img src="images/twitter3.png" alt="Twitter" /></a>
+            <a href="#"><img src="images/youtube3.png" alt="YouTube" /></a>
+          </div>
+        </div>
+
+        <!-- About -->
+        <div class="footer-col">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Find Store</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Blogs</a></li>
+          </ul>
+        </div>
+
+        <!-- Partnership -->
+        <div class="footer-col">
+          <h4>Partnership</h4>
+          <ul>
+            <li><a href="#">Sell with us</a></li>
+            <li><a href="#">Affiliate</a></li>
+            <li><a href="#">Advertise</a></li>
+          </ul>
+        </div>
+
+        <!-- Information -->
+        <div class="footer-col">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Money Refund</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- For Users -->
+        <div class="footer-col">
+          <h4>For Users</h4>
+          <ul>
+            <li><a href="#">Login</a></li>
+            <li><a href="#">Register</a></li>
+            <li><a href="#">My Orders</a></li>
+            <li><a href="#">Settings</a></li>
+          </ul>
+        </div>
+
+        <!-- Get App -->
+        <div class="footer-col get-app">
+          <h4>Get App</h4>
+          <img src="apple.png" alt="App Store" width="120" />
+          <img src="google.png" alt="Play Store" width="120" />
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>© 2025 eCommerce Project. All rights reserved.</p>
+        <div class="footer-country">
+          <img src="images/a.png" alt="Country Flag" width="25" />
+          <img src="images/expand_less.png" alt="Arrow" width="12" />
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
